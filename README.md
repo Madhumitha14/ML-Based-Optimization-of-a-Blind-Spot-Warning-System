@@ -4,7 +4,7 @@ This project investigated the potential of **machine learning–based approaches
 Motivated by the limitations of traditional rule-based decision logic, particularly high false-positive rates and complex parameter tuning. The study explored **data-driven solutions** to improve decision accuracy and reduce unnecessary braking interventions.
 
 The goal is to **improve braking intervention performance** through a **supervised binary classification approach**.  
-Seven machine learning models are used to classify ** breaking intervention events** into two categories:
+Seven machine learning models are used to classify **breaking intervention events** into two categories:
 
 - **Critical events:** hazardous situations where braking is required  
 - **Non-critical events:** false-positive activations where braking is not necessary  
