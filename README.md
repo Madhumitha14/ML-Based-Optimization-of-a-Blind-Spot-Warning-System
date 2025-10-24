@@ -1,7 +1,7 @@
 ### Overview
 
 This project investigated the potential of **machine learning–based approaches** to enhance braking event classification and overall system adaptability of an  advanced driver assistance system (ADAS).  
-Motivated by the limitations of traditional rule-based decision logic—particularly high false-positive rates and complex parameter tuning—the study explored **data-driven solutions** to improve decision accuracy and reduce unnecessary braking interventions.
+Motivated by the limitations of traditional rule-based decision logic, particularly high false-positive rates and complex parameter tuning. The study explored **data-driven solutions** to improve decision accuracy and reduce unnecessary braking interventions.
 
 The goal is to **improve braking intervention performance** through a **supervised binary classification approach**.  
 Seven machine learning models are used to classify ** breaking intervention events** into two categories:
