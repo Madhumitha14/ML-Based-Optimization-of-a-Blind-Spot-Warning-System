@@ -18,3 +18,9 @@ Ultimately, this framework aims to:
 - Reduce false-positive braking interventions  
 - Improve driver trust and comfort  
 - Provide a **scalable, adaptable foundation** for safety-critical automation
+
+### Confidentiality Note
+
+This repository contains **genericized and anonymized code** derived from a larger research project.  
+All proprietary signal names, internal identifiers, and dataset references have been **removed or replaced with placeholders** to protect confidential information.  
+Users may substitute their own data with a similar structure to reproduce and extend the framework.
